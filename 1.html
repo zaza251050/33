@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สิ่งแวดล้อมราชบุรี - การอนุรักษ์เพื่ออนาคต</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Sarabun', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f0f8f0;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2e7d32, #4caf50);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        nav {
+            background: #1b5e20;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 5px;
+            margin: 0 0.5rem;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background: #4caf50;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .section {
+            background: white;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid #4caf50;
+        }
+
+        h2 {
+            color: #2e7d32;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            color: #388e3c;
+            font-size: 1.3rem;
+            margin: 1rem 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .card {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 0.2rem 0.5rem;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        .tips {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-radius: 5px;
+        }
+
+        .action-button {
+            background: #4caf50;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            margin: 0.5rem;
+            transition: background 0.3s;
+        }
+
+        .action-button:hover {
+            background: #45a049;
+        }
+
+        .detail-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .detail-list li {
+            background: #f1f8e9;
+            margin: 0.5rem 0;
+            padding: 1rem;
+            border-radius: 5px;
+            border-left: 3px solid #81c784;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .stat-card {
+            text-align: center;
+            background: #e8f5e8;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.8rem; }
+            nav ul { flex-direction: column; align-items: center; }
+            .container { padding: 1rem; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌿 สิ่งแวดล้อมราชบุรี 🌿</h1>
+        <p>เมืองแห่งธรรมชาติและการอนุรักษ์เพื่ออนาคต</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#environment">🏞️ สิ่งแวดล้อม</a></li>
+            <li><a href="#conservation">🛡️ การอนุรักษ์</a></li>
+            <li><a href="#attractions">📍 สถานที่</a></li>
+            <li><a href="#problems">⚠️ ปัญหา</a></li>
+            <li><a href="#solutions">💡 แนวทางแก้ไข</a></li>
+            <li><a href="#action">🎯 ร่วมกิจกรรม</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section class="section">
+            <h2>📊 สถิติสิ่งแวดล้อมราชบุรี</h2>
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-number">5,196</div>
+                    <p>ตารางกิโลเมตร<br><small>พื้นที่จังหวัด</small></p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">847,089</div>
+                    <p>คน<br><small>จำนวนประชากร (2566)</small></p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">32%</div>
+                    <p>พื้นที่ป่าไม้<br><small>1,662 ตร.กม.</small></p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">10</div>
+                    <p>อำเภอ<br><small>ทั้งหมด</small></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="environment" class="section">
+            <h2>🌳 สิ่งแวดล้อมที่สำคัญในราชบุรี</h2>
+            
+            <div class="grid">
+                <div class="card">
+                    <h3>🌲 ระบบป่าไม้และพื้นที่สีเขียว</h3>
+                    <ul class="detail-list">
+                        <li><strong>อุทยานแห่งชาติเขาแหลม:</strong> พื้นที่ 84.12 ตร.กม. ป่าดิบชื้น ป่าดิบแล้ง และป่าผลัดใบ มีสัตว์ป่า 200+ ชนิด</li>
+                        <li><strong>ป่าพรุโบ่งคล้า:</strong> ป่าพรุขนาดใหญ่ที่สำคัญ เป็นแหล่งกักเก็บน้ำและป้องกันน้ำท่วม</li>
+                        <li><strong>ป่าไผ่โดนตอง:</strong> ป่าไผ่ธรรมชาติ มีไผ่หลากชนิด เป็นแหล่งวัตถุดิบหัตถกรรม</li>
+                        <li><strong>ป่าชุมชน:</strong> มากกว่า 50 แห่งทั่วจังหวัด ดูแลโดยชุมชนท้องถิ่น</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🏞️ แหล่งน้ำธรรมชาติ</h3>
+                    <ul class="detail-list">
+                        <li><strong>แม่น้ำแม่กลอง:</strong> ความยาว 140 กม. ใส่จังหวัด ไหลผ่าน 6 อำเภอ เป็นแหล่งน้ำหลักของจังหวัด</li>
+                        <li><strong>แม่น้ำเพชรบุรี:</strong> ไหลผ่านพื้นที่ทางตอนใต้ของจังหวัด</li>
+                        <li><strong>อ่างเก็บน้ำวชิรธาราธิราช:</strong> ความจุ 960 ล้านลูกบาศก์เมตร ให้น้ำเพื่อการเกษตรและอุปโภค</li>
+                        <li><strong>คลองและลำธาร:</strong> กว่า 200 สาย เชื่อมต่อระบบนิเวศน์น้ำ</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🕳️ ภูมิประเทศและถ้ำหินปูน</h3>
+                    <ul class="detail-list">
+                        <li><strong>ถ้ำเขาบิน:</strong> ถ้ำหินปูนขนาดใหญ่ มีหินงอกหินย้อยสวยงาม ยาว 400+ เมตร</li>
+                        <li><strong>ถ้ำเขาชะเมา:</strong> มีจิตรกรรมโบราณและซากฟอสซิล</li>
+                        <li><strong>เขาเตนาสเสริม:</strong> จุดสูงสุดของจังหวัด 1,249 เมตร เป็นแหล่งต้นน้ำ</li>
+                        <li><strong>เทือกเขาแกว:</strong> ทอดยาวจากเหนือสู่ใต้ มีระบบถ้ำหลายแห่ง</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🦋 ความหลากหลายทางชีวภาพ</h3>
+                    <ul class="detail-list">
+                        <li><strong>สัตว์เลี้ยงลูกด้วยนม:</strong> เสือโคร่ง กวาง ลิง กิ้งก่า รวม 45+ ชนิด</li>
+                        <li><strong>นก:</strong> มากกว่า 250 ชนิด รวมนกหายาก เช่น นกเงือกป่า</li>
+                        <li><strong>สัตว์น้ำ:</strong> ปลาพื้นเมือง 80+ ชนิด กบ เขียด จระเข้น้ำจืด</li>
+                        <li><strong>แมลงและผีเสื้อ:</strong> ผีเสื้อ 200+ ชนิด มดเป็นสัตว์บ่งชี้ระบบนิเวศ</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="conservation" class="section">
+            <h2>🛡️ วิธีการอนุรักษ์สิ่งแวดล้อม</h2>
+            
+            <div class="grid">
+                <div class="card">
+                    <h3>♻️ การจัดการขยะและของเสีย</h3>
+                    <p><strong>ปัญหา:</strong> ราชบุรีผลิตขยะ 450 ตัน/วัน มีขยะพลาสติก 25%</p>
+                    <ul class="detail-list">
+                        <li><span class="highlight">แยกขยะ 4 ประเภท:</span> อินทรีย์, รีไซเคิล, อันตราย, ทั่วไป</li>
+                        <li><span class="highlight">ลดขยะพลาสติก:</span> ใช้ถุงผ้า กล่องอาหารส่วนตัว หลอดไผ่/สแตนเลส</li>
+                        <li><span class="highlight">ทำปุ๋ยหมัก:</span> จากเศษอาหาร ใบไม้แห้ง ลดขยะ 40%</li>
+                        <li><span class="highlight">รีไซเคิลของใช้:</span> ขายของเก่า ซ่อมแซมแทนทิ้ง แปรรูปให้ใช้ใหม่</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>💧 การอนุรักษ์และจัดการน้ำ</h3>
+                    <p><strong>ปัญหา:</strong> คุณภาพน้ำในแม่น้ำแม่กลองเสื่อมโทรม BOD เฉลี่ย 4.2 mg/L</p>
+                    <ul class="detail-list">
+                        <li><span class="highlight">ใช้น้ำอย่างประหยัด:</span> ติดตั้งอุปกรณ์ประหยัดน้ำ เก็บน้ำฝนใช้</li>
+                        <li><span class="highlight">บำบัดน้ำเสีย:</span> ระบบบำบัดน้ำเสียชุมชน บ่อหมักไร้อากาศ</li>
+                        <li><span class="highlight">ไม่ทิ้งขยะลงน้ำ:</span> รณรงค์ชุมชนริมน้ำ ตั้งจุดเก็บขยะ</li>
+                        <li><span class="highlight">ปลูกพืชกรองน้ำ:</span> ปลูกผักตบชวา แสงจันทร์ บัวหลวงบำบัดน้ำเสีย</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🌱 การปลูกป่าและฟื้นฟูระบบนิเวศ</h3>
+                    <p><strong>เป้าหมาย:</strong> เพิ่มพื้นที่ป่าไม้เป็น 35% ใน 5 ปี</p>
+                    <ul class="detail-list">
+                        <li><span class="highlight">ปลูกป่าชุมชน:</span> ปลูกไผ่ ไผ่ป่า มะค่าโมง ยางนา ตามความเหมาะสม</li>
+                        <li><span class="highlight">ป่าต้นน้ำ:</span> ปลูกป่าบนเขาสูง ป้องกันการพังทลาย</li>
+                        <li><span class="highlight">ปลูกพื้นเมือง:</span> เลือกต้นไม้พื้นเมือง ต้านทานโรคได้ดี</li>
+                        <li><span class="highlight">ดูแลระยะยาว:</span> ติดตามการเจริญเติบโต กำจัดวัชพืช</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🚲 การลดการปล่อยก๊าซเรือนกระจก</h3>
+                    <p><strong>เป้าหมาย:</strong> ลดการปล่อย CO2 30% ภายใน 2030</p>
+                    <ul class="detail-list">
+                        <li><span class="highlight">การเดินทาง:</span> ใช้จักรยาน รถสาธารณะ รถร่วม คาร์พูล</li>
+                        <li><span class="highlight">พลังงานสะอาด:</span> โซล่าร์เซลล์ บิโอแก๊ส พลังงานลม</li>
+                        <li><span class="highlight">อาคารประหยัดพลังงาน:</span> ใช้หลอดไฟ LED ระบบปรับอากาศประสิทธิภาพสูง</li>
+                        <li><span class="highlight">เกษตรคาร์บอนต่ำ:</span> ลดใช้ปุ๋ยเคมี เพิ่มการเก็บคาร์บอนในดิน</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="attractions" class="section">
+            <h2>📍 สถานที่ท่องเที่ยวเชิงอนุรักษ์</h2>
+            
+            <div class="grid">
+                <div class="card">
+                    <h3>🏞️ อุทยานแห่งชาติเขาแหลม</h3>
+                    <p><strong>พิกัด:</strong> อำเภอสวนผึ้ง | <strong>พื้นที่:</strong> 84.12 ตร.กม.</p>
+                    <ul class="detail-list">
+                        <li><strong>ไฮไลท์:</strong> น้ำตกไทรโยค น้ำตกเอราวัณ ถ้ำลาวา ป่าดิบชื้น</li>
+                        <li><strong>สัตว์ป่า:</strong> เสือโคร่ง ลิงใบหน้าแดง นกเงือกป่า ผีเสื้อหายาก</li>
+                        <li><strong>กิจกรรม:</strong> เดินป่า ดูนก ศึกษาธรรมชาติ แคมป์ปิ้ง</li>
+                        <li><strong>เวลาเปิด:</strong> 6:00-18:00 น. | <strong>ค่าเข้า:</strong> ผู้ใหญ่ 30 บาท เด็ก 15 บาท</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🌿 ป่าไผ่โดนตอง</h3>
+                    <p><strong>พิกัด:</strong> อำเภอโพธาราม | <strong>พื้นที่:</strong> 500 ไร่</p>
+                    <ul class="detail-list">
+                        <li><strong>ไผ่พื้นเมือง:</strong> ไผ่รวก ไผ่เลี้ยง ไผ่ป่า ไผ่หวาน รวม 15 ชนิด</li>
+                        <li><strong>การใช้ประโยชน์:</strong> หัตถกรรม เฟอร์นิเจอร์ อาหาร ยาสมุนไพร</li>
+                        <li><strong>เส้นทางเดิน:</strong> 3 เส้นทาง ระยะ 1-3 กม. มีป้ายแนะนำ</li>
+                        <li><strong>บริการ:</strong> ร้านของฝาก อาหารท้องถิ่น ที่พัก homestay</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🦋 ศูนย์เรียนรู้ผีเสื้อ</h3>
+                    <p><strong>พิกัด:</strong> อำเภอปากท่อ | <strong>พื้นที่:</strong> 20 ไร่</p>
+                    <ul class="detail-list">
+                        <li><strong>ผีเสื้อพื้นเมือง:</strong> 180+ ชนิด รวมผีเสื้อหายาก เช่น Trogonoptera brookiana</li>
+                        <li><strong>พืชอาหารผีเสื้อ:</strong> สวนพืชเฉพาะที่ผีเสื้อแต่ละชนิดใช้วางไข่</li>
+                        <li><strong>กิจกรรมเรียนรู้:</strong> ศึกษาวงจรชีวิต การอนุบาลตัวอ่อน การปล่อย</li>
+                        <li><strong>ผลิตภัณฑ์:</strong> ขายดักแด้ผีเสื้อ พืชผีเสื้อ หนังสือความรู้</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🏛️ วัดถ้ำเขาบิน</h3>
+                    <p><strong>พิกัด:</strong> อำเภอบ้านโป่ง | <strong>อายุ:</strong> กว่า 700 ปี</p>
+                    <ul class="detail-list">
+                        <li><strong>ถ้ำหินปูน:</strong> ความลึก 400 เมตร ห้อง 7 ห้อง หินงอกหินย้อยสวยงาม</li>
+                        <li><strong>ประวัติศาสตร์:</strong> พระพุทธรูปโบราณ จิตรกรรมฝาผนัง ศิลาจารึก</li>
+                        <li><strong>ระบบนิเวศถ้ำ:</strong> ค้างคาว งู จิ้งจก แมลงถ้ำหายาก</li>
+                        <li><strong>วัฒนธรรม:</strong> งานประเพณี การบวช การอนุรักษ์ศิลปะ</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="problems" class="section">
+            <h2>⚠️ ปัญหาสิ่งแวดล้อมที่สำคัญ</h2>
+            
+            <div class="grid">
+                <div class="card">
+                    <h3>🏭 มลพิษทางอากาศ</h3>
+                    <ul class="detail-list">
+                        <li><strong>แหล่งที่มา:</strong> โรงงานอุตสาหกรรม 2,400+ แห่ง รถยนต์ การเผาในพื้นที่เกษตร</li>
+                        <li><strong>สถิติ:</strong> PM2.5 เฉลี่ย 35-45 μg/m³ เกินมาตรฐาน (25 μg/m³)</li>
+                        <li><strong>ผลกระทบ:</strong> โรคทางเดินหายใจ โรคหัวใจ การมองเห็นลดลง</li>
+                        <li><strong>พื้นที่เสี่ยง:</strong> อำเภอเมือง บ้านโป่ง ปากท่อ โพธาราม</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>💧 การเสื่อมโทรมของแหล่งน้ำ</h3>
+                    <ul class="detail-list">
+                        <li><strong>แม่น้ำแม่กลอง:</strong> BOD 4.2 mg/L เกินมาตรฐาน (2.0 mg/L)</li>
+                        <li><strong>สาเหตุ:</strong> น้ำเสียจากชุมชน 40% โรงงาน 35% การเกษตร 25%</li>
+                        <li><strong>ปัญหาเพิ่มเติม:</strong> ตื่นเขิน การขุดทราย น้ำท่วมฤดูฝน ขาดแคลนฤดูแล้ง</li>
+                        <li><strong>ผลกระทบ:</strong> สัตว์น้ำตาย ประมง​ลดลง น้ำดื่มปนเปื้อน</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🌳 การลดลงของพื้นที่ป่าไม้</h3>
+                    <ul class="detail-list">
+                        <li><strong>สถิติ:</strong> ป่าไม้ลดจาก 45% (50 ปีที่แล้ว) เหลือ 32% ปัจจุบัน</li>
+                        <li><strong>สาเหตุ:</strong> การขยายตัวเมือง เกษตรกรรม การตัดไม้ อุตสาหกรรม</li>
+                        <li><strong>พื้นที่เสี่ยง:</strong> ป่าชุมชน ป่าริมน้ำ ป่าบนเขาสูง</li>
+                        <li><strong>ผลกระทบ:</strong> ดินเสื่อมโทรม น้ำท่วม ภัยแล้ง สูญเสียความหลากหลายชีวภาพ</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🗑️ ปัญหาขยะและของเสีย</h3>
+                    <ul class="detail-list">
+                        <li><strong>ปริมาณขยะ:</strong> 450 ตัน/วัน เพิ่มขึ้น 8% ต่อปี</li>
+                        <li><strong>องค์ประกอบ:</strong> อินทรีย์ 45% พลาสติก 25% กระดาษ 15% อื่นๆ 15%</li>
+                        <li><strong>ขยะอันตราย:</strong> แบตเตอรี่ เคมีเกษตร ขยะอิเล็กทรอนิกส์ เพิ่มขึ้น</li>
+                        <li><strong>ปัญหาการจัดการ:</strong> ไม่แยกขยะ ขาดพื้นที่ฝังกลบ ขาดงบประมาณ</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="solutions" class="section">
+            <h2>💡 แนวทางแก้ไขปัญหาสิ่งแวดล้อม</h2>
+            
+            <div class="tips">
+                <h3>📋 แผนการดำเนินงาน 5 ปี (
